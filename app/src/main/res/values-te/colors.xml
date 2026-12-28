@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_primary">#2DD4BF</color>
+    <color name="neon_secondary">#0D9488</color>
+    <color name="neon_glow">#382DD4BF</color>
+    <color name="neon_border">#662DD4BF</color>
+</resources>

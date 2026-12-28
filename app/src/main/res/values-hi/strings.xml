@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ऑरालोकेल</string>
+    <string name="lang_badge">हिन्दी • भारत</string>
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">शुभ दोपहर</string>
+    <string name="greeting_evening">शुभ संध्या</string>
+    <string name="hero_title">एक ऐप। हर भाषा।</string>
+    <string name="hero_subtitle">हर शब्द, थीम रंग और तारीख Android लोकैल संसाधनों से तुरंत बदल जाते हैं।</string>
+    <string name="tile_locale_title">भाषा कोड</string>
+    <string name="tile_script_title">लिपि</string>
+    <string name="tile_script_value">देवनागरी</string>
+    <string name="tile_date_title">स्थानीय तारीख</string>
+    <string name="tile_region_title">भाषा</string>
+    <string name="tile_region_value">हिन्दी</string>
+    <string name="btn_insight_open">भाषा विवरण देखें</string>
+    <string name="btn_insight_close">भाषा विवरण छुपाएं</string>
+    <string name="insight_heading">Android यह स्क्रीन कैसे चुनता है</string>
+    <string name="insight_body">Android आपकी सक्रिय भाषा पढ़ता है और बिना कोड बदले res/values-hi के टेक्स्ट और रंग अपने आप लोड करता है।</string>
+    <string name="btn_speak">उच्चारण सुनें</string>
+    <string name="btn_sync_device">डिवाइस सिस्टम भाषा से सिंक करें</string>
+    <string name="toast_speaking">हिन्दी में बोला जा रहा है...</string>
+    <string name="toast_synced">डिवाइस सिस्टम भाषा से सिंक हो गया</string>
+    <plurals name="active_languages_count">
+        <item quantity="one">%1$d सक्रिय भाषा</item>
+        <item quantity="other">%1$d सक्रिय भाषाएँ</item>
+    </plurals>
+    <string name="formatted_price">मूल्य: %1$s</string>
+    <string name="picker_title">भाषा / क्षेत्र चुनें</string>
+    <string name="picker_system_default">सिस्टम डिफ़ॉल्ट का उपयोग करें</string>
+</resources>

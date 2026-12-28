@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ఔరాలోకేల్</string>
+    <string name="lang_badge">తెలుగు • భారత్</string>
+    <string name="greeting_morning">శుభోదయం</string>
+    <string name="greeting_afternoon">శుభ మధ్యాహ్నం</string>
+    <string name="greeting_evening">శుభ సాయంత్రం</string>
+    <string name="hero_title">ఒకే యాప్. ప్రతి భాష.</string>
+    <string name="hero_subtitle">ప్రతి పదం, థీమ్ రంగు మరియు తేదీ Android లోకేల్ రిసోర్సుల నుండి వెంటనే మారుతాయి.</string>
+    <string name="tile_locale_title">భాషా కోడ్</string>
+    <string name="tile_script_title">లిపి</string>
+    <string name="tile_script_value">తెలుగు</string>
+    <string name="tile_date_title">స్థానిక తేదీ</string>
+    <string name="tile_region_title">భాష</string>
+    <string name="tile_region_value">తెలుగు</string>
+    <string name="btn_insight_open">భాషా వివరాలు చూడండి</string>
+    <string name="btn_insight_close">భాషా వివరాలు దాచండి</string>
+    <string name="insight_heading">Android ఈ స్క్రీన్‌ను ఎలా ఎంచుకుంటుంది</string>
+    <string name="insight_body">Android మీ ప్రస్తుత భాషను గుర్తించి, కోడ్ మార్చకుండానే res/values-te లోని టెక్స్ట్ మరియు రంగులను ఆటోమేటిక్‌గా లోడ్ చేస్తుంది.</string>
+    <string name="btn_speak">ఉచ్చారణ వినండి</string>
+    <string name="btn_sync_device">డివైస్ సిస్టమ్ భాషతో సింక్ చేయండి</string>
+    <string name="toast_speaking">తెలుగులో వినిపిస్తోంది...</string>
+    <string name="toast_synced">డివైస్ సిస్టమ్ భాషతో సింక్ అయింది</string>
+    <plurals name="active_languages_count">
+        <item quantity="one">%1$d సక్రియ భాష</item>
+        <item quantity="other">%1$d సక్రియ భాషలు</item>
+    </plurals>
+    <string name="formatted_price">ధర: %1$s</string>
+    <string name="picker_title">భాష / ప్రాంతాన్ని ఎంచుకోండి</string>
+    <string name="picker_system_default">సిస్టమ్ డిఫాల్ట్‌ని అనుసరించండి</string>
+</resources>

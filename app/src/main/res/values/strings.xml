@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraLocale</string>
+    <string name="lang_badge">English • Global</string>
+    <string name="greeting_morning">GOOD MORNING</string>
+    <string name="greeting_afternoon">GOOD AFTERNOON</string>
+    <string name="greeting_evening">GOOD EVENING</string>
+    <string name="hero_title">One App. Every Voice.</string>
+    <string name="hero_subtitle">Every word, color accent, and date updates instantly from Android locale resources.</string>
+    <string name="tile_locale_title">LOCALE TAG</string>
+    <string name="tile_script_title">SCRIPT</string>
+    <string name="tile_script_value">Latin</string>
+    <string name="tile_date_title">LOCAL DATE</string>
+    <string name="tile_region_title">LANGUAGE</string>
+    <string name="tile_region_value">English</string>
+    <string name="btn_insight_open">Explore Language Specs</string>
+    <string name="btn_insight_close">Hide Language Specs</string>
+    <string name="insight_heading">How Android Picks This Screen</string>
+    <string name="insight_body">Android reads your active locale and automatically loads res/values/strings.xml and res/values/colors.xml without changing app logic.</string>
+    <string name="btn_speak">Hear Pronunciation</string>
+    <string name="btn_sync_device">Reset to Device System Language</string>
+    <string name="toast_speaking">Speaking in English...</string>
+    <string name="toast_synced">Synced with device system language</string>
+    <plurals name="active_languages_count">
+        <item quantity="one">%1$d active language</item>
+        <item quantity="other">%1$d active languages</item>
+    </plurals>
+    <string name="formatted_price">Price: %1$s</string>
+    <string name="picker_title">Select Language / Region</string>
+    <string name="picker_system_default">Follow System Default</string>
+</resources>
